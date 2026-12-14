@@ -1,18 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My First Styled Page</title>
-  <!-- Links the external CSS file -->
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Prernafolio</title>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-  <div class="container">
-    <h1>Welcome to My Website</h1>
-    <p>This is a simple paragraph styled with basic CSS properties. How do you like them apples?</p>
-    <button class="btn">Click Me</button>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">Prernafolio</a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">About Me</a></li>
+      <li><a href="index.html#past-work">My Past Work</a></li>
+      <li><a href="index.html#work">Work Samples</a></li>
+      <li><a href="perspectives.html">Perspectives</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact">Contact</a>
   </div>
+</header>
+<main id="main">
+<section class="hero wrap">
+  <h1 class="display">Welcome To<br>Prernafolio</h1>
+  <div class="hero-lower">
+    <div>
+      <p class="lede intro-line">I'm Prerna and this is my corner of the internet.</p>
+      <p class="lede">If you are reading this, I'm guessing that you are a prospective employer trying to gauge my writing skills and I hope that exploring this site can answer your questions.</p>
+      <a class="pill" href="#work">Work Samples<span class="dot" aria-hidden="true"></span></a>
+    </div>
+    <div class="connect">
+      <p class="label">Contact</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/prernafolio/" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="mailto:prernaworkrelated@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
 
+<section id="readme" class="section wrap">
+  <div class="box">
+    <div class="box-head"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><strong>ReadMe.md</strong></div>
+    <div class="readme-body">
+      <p>What does this portfolio contain:</p>
+      <ul>
+        <li><a href="#about">About me</a></li>
+        <li><a href="#past-work">My past work</a></li>
+        <li><a href="perspectives.html">Some of my perspectives</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section wrap">
+  <div class="sec-head"><h2>About Me</h2></div>
+  <div class="about-grid">
+    <p class="lede">I've been working in B2B Marketing for 3+ years, focusing on website optimization, email marketing, LinkedIn outreach and thought leadership content.</p>
+    <p>Currently, I'm at Insillion, an InsurTech platform adopted by carriers and MGAs. Here I am responsible for all things organic marketing and sales enablement, from presentations, messaging and positioning guidelines to educational videos, I take ownership.</p>
+  </div>
+  <p class="three-intro">I believe that the heart of marketing lies in three things</p>
+  <ol class="three">
+    <li><span class="num">01</span><p>Understanding your customer's problems and working towards fixing them</p></li>
+    <li><span class="num">02</span><p>Being present and active in communities and spaces where your customers are spending their time</p></li>
+    <li><span class="num">03</span><p>Iteratively evolving your business alongside your customer's needs</p></li>
+  </ol>
+  <p class="closing">My best work happens at the intersection of these three things.</p>
+</section>
+
+<section id="past-work" class="section wrap">
+  <div class="sec-head ruled"><h2>My Past Work</h2></div>
+
+  <article class="split">
+    <div class="left">
+      <h3><img class="logo" src="assets/insillion-logo.png" alt="Insillion" width="600" height="102"></h3>
+      <p class="role">Senior Marketing Executive</p>
+    </div>
+    <div class="right">
+      <p class="sub">About The Organization:</p>
+      <ul class="rows">
+        <li>B2B Enterprise SaaS</li>
+        <li>Insurance focused</li>
+        <li>250+ employees</li>
+        <li>Target Regions: India, Middle East, APAC and North America</li>
+      </ul>
+      <p class="sub">About My Work Here:</p>
+      <p>As the second marketing hire for Insillion, I worked on the GTM for the North America region, focusing on establishing the foundation for messaging and positioning guidelines while building the approach for inbound and outbound marketing.</p>
+      <a class="text-link" href="#work">Work Samples <span class="arr" aria-hidden="true">&#8595;</span></a>
+    </div>
+  </article>
+
+  <article class="split">
+    <div class="left">
+      <h3>News Media — Journalism</h3>
+      <p>As a journalism student, I had the opportunity to research, interview and write news articles about new business initiatives, government policies and more.</p>
+    </div>
+    <div class="right">
+      <img class="logo" src="assets/financial-express-logo.png" alt="Financial Express" onerror="this.remove()">
+      <h4 class="sub-strong">Financial Express — Intern</h4>
+      <ul class="rows">
+        <li><a href="https://www.financialexpress.com/business/sme-msme-fin-pos-company-mswipe-gets-rbi-approval-for-payment-aggregator-license-to-add-2-lakh-merchants-in-fy23-2623739/" target="_blank" rel="noopener"><span class="t">Fin-POS company Mswipe gets RBI approval for payment aggregator license, to add 2 lakh merchants in FY23</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://www.financialexpress.com/business/sme-msme-eodb-walmart-flipkart-partner-with-assam-govt-to-help-local-msmes-expand-via-e-commerce-2617879/" target="_blank" rel="noopener"><span class="t">Walmart, Flipkart partner with Assam govt to help local MSMEs expand via e-commerce</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://www.financialexpress.com/business/sme-msme-green-how-sidbi-is-helping-msmes-go-green-in-line-with-indias-climate-commitments-2585420/" target="_blank" rel="noopener"><span class="t">How SIDBI is helping MSMEs go green in line with India's climate commitments</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://www.financialexpress.com/business/sme-msme-tech-msmes-see-technology-as-cost-centre-due-to-lack-of-awareness-experts-2582027/" target="_blank" rel="noopener"><span class="t">MSMEs see technology as a cost centre due to lack of awareness: experts</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section id="work" class="section wrap">
+  <div class="sec-head ruled"><h2>Work Samples<sup>(6)</sup></h2></div>
+  <ol class="work-list">
+    <li><a href="work/long-form-content.html"><span class="w-name">Long Form Content</span><span class="w-num">/01</span></a></li>
+    <li><a href="work/aeo-optimization.html"><span class="w-name">AEO Optimization</span><span class="w-num">/02</span></a></li>
+    <li><a href="work/press-releases.html"><span class="w-name">Press Releases</span><span class="w-num">/03</span></a></li>
+    <li><a href="work/video-marketing.html"><span class="w-name">Video Marketing</span><span class="w-num">/04</span></a></li>
+    <li><a href="work/email-marketing.html"><span class="w-name">Email Marketing</span><span class="w-num">/05</span></a></li>
+    <li><a href="work/sales-enablement.html"><span class="w-name">Sales Enablement</span><span class="w-num">/06</span></a></li>
+  </ol>
+</section>
+
+<section id="perspectives" class="section wrap">
+  <div class="sec-head ruled"><h2>Perspectives<sup>(2)</sup></h2></div>
+  <ol class="work-list small">
+    <li><a href="perspectives.html#observations"><span class="w-name">Some of my observations</span><span class="w-num">/01</span></a></li>
+    <li><a href="perspectives.html#business-publications"><span class="w-name">Business Publications</span><span class="w-num">/02</span></a></li>
+  </ol>
+</section>
+<section id="contact" class="section wrap contact">
+  <p class="label">Contact</p>
+  <div class="contact-row">
+    <a class="pill" href="https://www.linkedin.com/in/prernafolio/" target="_blank" rel="noopener">LinkedIn<span class="dot" aria-hidden="true"></span></a>
+    <a class="contact-email" href="mailto:prernaworkrelated@gmail.com">prernaworkrelated@gmail.com</a>
+  </div>
+</section>
+</main>
+<footer class="wrap">
+  <div class="footer-inner">
+    <p>The HTML is generated using Claude but the words are all mine ;)</p>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/prernafolio/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:prernaworkrelated@gmail.com">Email</a></li>
+    </ul>
+    <a class="to-top" href="#top">Back to top &#8593;</a>
+  </div>
+</footer>
 </body>
 </html>
